@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>STRYDE — Premium Sneakers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="#" class="logo">STRY<span>DE.</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#shop">Shop</a></li>
+    <li><a href="#features">Why Us</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="icon-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+    <button class="icon-btn cart-btn" id="cartBtn" aria-label="Cart">
+      <i class="fas fa-shopping-bag"></i>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- Cart Drawer -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <h3>Your Bag</h3>
+    <button id="closeCart" aria-label="Close"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Your bag is empty. Add something fresh 🔥</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total-row"><span>Total</span><span id="cartTotal">Rs. 0</span></div>
+    <button class="btn-solid full" id="checkoutBtn">Checkout — Coming Soon</button>
+  </div>
+</aside>
+
+<!-- HERO -->
+<header id="hero">
+  <div class="hero-text">
+    <p class="kicker">New Drop · Spring Collection</p>
+    <h1>STEP INTO<br/><span class="outline-text">SOMETHING</span><br/>BOLD.</h1>
+    <p class="hero-desc">Engineered for movement. Designed for the streets. STRYDE sneakers blend comfort technology with statement style.</p>
+    <div class="hero-cta">
+      <a href="#shop" class="btn-solid">Shop Collection</a>
+      <a href="#features" class="btn-line">Learn More <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+  <div class="hero-shoe">
+    <div class="shoe-glow"></div>
+    <svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg" class="hero-shoe-svg" role="img" aria-label="Featured sneaker">
+      <path d="M14 70 Q10 60 20 54 L42 40 Q58 30 78 32 L132 38 Q150 40 158 52 L162 64 Q164 72 156 76 L40 80 Q18 80 14 70 Z" fill="#ff5c1a"/>
+      <path d="M42 40 Q58 30 78 32 L120 36 L96 56 L42 50 Z" fill="#ffb199" opacity="0.6"/>
+      <path d="M14 70 Q10 78 22 82 L150 82 Q166 80 162 70 L156 76 Q150 80 132 80 L30 80 Q18 80 14 70 Z" fill="#15140f"/>
+      <circle cx="70" cy="46" r="2.6" fill="white" opacity=".9"/>
+      <circle cx="82" cy="44" r="2.6" fill="white" opacity=".9"/>
+      <circle cx="94" cy="43" r="2.6" fill="white" opacity=".9"/>
+    </svg>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>FREE DELIVERY NATIONWIDE</span><span>★</span><span>30-DAY RETURN POLICY</span><span>★</span>
+    <span>CASH ON DELIVERY AVAILABLE</span><span>★</span><span>NEW ARRIVALS WEEKLY</span><span>★</span>
+    <span>FREE DELIVERY NATIONWIDE</span><span>★</span><span>30-DAY RETURN POLICY</span><span>★</span>
+    <span>CASH ON DELIVERY AVAILABLE</span><span>★</span><span>NEW ARRIVALS WEEKLY</span><span>★</span>
+  </div>
+</div>
+
+<!-- SHOP -->
+<section id="shop">
+  <div class="section-head">
+    <p class="kicker">The Lineup</p>
+    <h2>Shop the Collection</h2>
+  </div>
+
+  <div class="filter-row" id="filterRow">
+    <button class="filter-chip active" data-filter="all">All</button>
+    <button class="filter-chip" data-filter="running">Running</button>
+    <button class="filter-chip" data-filter="casual">Casual</button>
+    <button class="filter-chip" data-filter="sport">Sport</button>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="section-head">
+    <p class="kicker">The Difference</p>
+    <h2>Why STRYDE</h2>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <i class="fas fa-feather"></i>
+      <h3>Featherlight Build</h3>
+      <p>Engineered foam soles that feel like walking on air, all day long.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-shield-halved"></i>
+      <h3>Built to Last</h3>
+      <p>Reinforced stitching and premium materials tested for 500+ miles.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-leaf"></i>
+      <h3>Sustainably Made</h3>
+      <p>70% recycled materials without compromising on comfort or style.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-money-bill-wave"></i>
+      <h3>Cash on Delivery</h3>
+      <p>Pay when it arrives — COD available nationwide for total peace of mind.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-truck-fast"></i>
+      <h3>Fast Free Shipping</h3>
+      <p>Every order ships free and arrives within 2-4 business days.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="section-head">
+    <p class="kicker">Word on the Street</p>
+    <h2>What Customers Say</h2>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"Most comfortable sneakers I've owned. Wore them on a long hike and got zero blisters."</p>
+      <span class="reviewer">— Hamza K., Lahore</span>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"The design looks even better in person. Got compliments the first day I wore them."</p>
+      <span class="reviewer">— Sara M., Karachi</span>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★☆</div>
+      <p>"Great quality for the price. Sizing runs slightly large — order half a size down."</p>
+      <span class="reviewer">— Bilal A., Rawalpindi</span>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter">
+  <h2>Get 15% Off Your First Order</h2>
+  <p>Join the list for drops, restocks, and exclusive deals.</p>
+  <form id="newsForm">
+    <input type="email" id="newsEmail" placeholder="Enter your email" required/>
+    <button type="submit">Subscribe</button>
+  </form>
+  <p class="news-status" id="newsStatus"></p>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <a href="#" class="logo">STRY<span>DE.</span></a>
+    <p>Crafted and coded by Arsalan Ramzan</p>
+    <div class="footer-socials">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
